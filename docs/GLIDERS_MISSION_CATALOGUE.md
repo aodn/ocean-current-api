@@ -1,6 +1,7 @@
 # Gliders mission catalogue API
 
 The API reads the version 1 catalogue produced by
+[`scripts/cron/gliders/`](../scripts/cron/gliders/README.md), first added in
 [aodn/data-services PR #1276](https://github.com/aodn/data-services/pull/1276).
 It uses `REMOTE_BASE_URL` + `REMOTE_RESOURCE_PATH` +
 `api/gliders/gliders-catalogue.json`. The caller cannot override the source URL.
