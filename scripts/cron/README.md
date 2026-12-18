@@ -2,7 +2,7 @@
 
 Scripts that run on the legacy EC2 server on a schedule and generate the JSON index files this API reads.
 
-> **Merging to `main` is the deployment.** The cron jobs download these scripts from `main` on GitHub each time they run, so the next scheduled run uses whatever is merged. Gliders migration and cron cutover are described below (aodn/backlog#9723).
+> **Merging to `main` is the deployment.** The cron jobs download these scripts from `main` on GitHub each time they run, so the next scheduled run uses whatever is merged. Gliders operations are described below.
 
 | Script | Purpose |
 | --- | --- |
