@@ -71,6 +71,8 @@ data/
 *.sqlite
 
 # AI agents
+.claude
+.agents
 *.php
 !scripts/cron/tests/**/*.php
 
